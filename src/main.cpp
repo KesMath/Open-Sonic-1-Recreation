@@ -108,10 +108,10 @@ SonicResources::Sounds loadSounds(ResourceStore &store,
         .ring = loadSound(SND_RING_FILE),
         .ringLoss = loadSound(SND_RING_LOSS_FILE),
         .spring = loadSound(SND_SPRING_FILE),
+        .endSignSpin = loadSound(SND_END_TABLE_FILE),
         .ding = loadSound(SND_COUNT_END_FILE),
         .beep = loadSound(SND_BEEP_FILE),
         .breaking = loadSound(SND_PLT_CRUSH_FILE),
-        .endSignSpin = loadSound(SND_END_TABLE_FILE),
     };
 
     return sounds;

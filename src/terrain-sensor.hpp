@@ -208,8 +208,8 @@ private:
             .x = x, .y = y
         }, {
             .fillColor = color,
-            .borderThickness = 0.25f,
-            .borderColor = artist_api::Color::fromARGB(0xAA'00'00'00)
+            .borderColor = artist_api::Color::fromARGB(0xAA'00'00'00),
+            .borderThickness = 0.25f
         });
     }
 };

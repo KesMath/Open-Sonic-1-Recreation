@@ -54,16 +54,13 @@ public:
 
     void draw(Camera &cam) {
         cam.getScr().artist().drawRectangleRadius(
-            {.x = static_cast<float>(m_radius.x),
-             .y = static_cast<float>(m_radius.y)},
-            {.x = m_position.x - cam.getPos().x,
-             .y = m_position.y - cam.getPos().y},
-            {.borderColor = artist_api::Color::fromARGB(0xAAFF00FF),
-             .borderThickness = 1.f,
-             .fillColor = artist_api::Color::fromARGB(0)});
+            {.x = static_cast<float>(m_radius.x), .y = static_cast<float>(m_radius.y)},
+            {.x = m_position.x - cam.getPos().x,  .y = m_position.y - cam.getPos().y},
+            {.fillColor = artist_api::Color::fromARGB(0),
+             .borderColor = artist_api::Color::fromARGB(0xAAFF00FF),
+             .borderThickness = 1.f}
+        );
     }
-
-private:
     v2f &m_position;
     v2i m_radius;
 };

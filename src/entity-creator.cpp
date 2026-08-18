@@ -1,5 +1,4 @@
 #include "entity-creator.hpp"
-#include "print"
 
 #include "core/Geometry.h"
 #include "core/game_enviroment/artist/ArtistStructs.h"

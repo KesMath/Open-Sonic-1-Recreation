@@ -8,6 +8,7 @@
 
 #include "core/Geometry.h"
 #include "hex-angle.hpp"
+#include <cstring>
 
 namespace terrain {
 

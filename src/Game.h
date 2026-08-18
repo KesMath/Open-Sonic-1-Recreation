@@ -80,8 +80,8 @@ private:
     };
 
     SceneUpdateContext sceneUpdateCtx_ = SceneUpdateContext {
-        .sceneDirector = sceneDirector_,
-        .input = env_.input()
+        .input = env_.input(),
+        .sceneDirector = sceneDirector_
     };
 
     SceneDrawContext sceneDrawCtx_ = SceneDrawContext {

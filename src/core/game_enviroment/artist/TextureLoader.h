@@ -2,6 +2,7 @@
 #define OS1R_TEXTURELOADER_H
 
 #include <string>
+#include <memory>
 #include <vector>
 
 #include "Artist.h"
